@@ -22,6 +22,19 @@
 ##     groupId: com.example.dropwizard                                   # Group ID of the module artifact
 ##     artifactId: module-name                                           # Artifact ID of the module artifact
 
+## Bundles that have been tested on Dropwizard 5.0
+- name: dropwizard-twirp
+  url: https://github.com/dennyac/jaxrs-twirp/tree/main/dropwizard-twirp
+  description: Serve and call Twirp RPC services defined in Protocol Buffers
+  dropwizard:
+    - 5.0+
+  license: Apache-2.0
+  maven:
+    url: https://central.sonatype.com/artifact/com.dennyac.twirp/dropwizard-twirp/
+    groupId: com.dennyac.twirp
+    artifactId: dropwizard-twirp
+
+
 ## Bundles that have been tested on Dropwizard 4.0
 - name: dropwizard-openfeature
   url: https://github.com/sideshowcoder/dropwizard-openfeature
